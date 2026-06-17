@@ -1,0 +1,12 @@
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\bin\Debug\net8.0\LeaveManagementSystem.Infrastructure.deps.json
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\bin\Debug\net8.0\LeaveManagementSystem.Infrastructure.dll
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\bin\Debug\net8.0\LeaveManagementSystem.Infrastructure.pdb
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.AssemblyInfo.cs
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.sourcelink.json
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.dll
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\refint\LeaveManagementSystem.Infrastructure.dll
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\LeaveManagementSystem.Infrastructure.pdb
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Infrastructure\obj\Debug\net8.0\ref\LeaveManagementSystem.Infrastructure.dll

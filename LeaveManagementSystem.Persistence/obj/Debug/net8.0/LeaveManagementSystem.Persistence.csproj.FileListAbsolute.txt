@@ -1,0 +1,6 @@
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Persistence\obj\Debug\net8.0\LeaveManagementSystem.Persistence.csproj.AssemblyReference.cache
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Persistence\obj\Debug\net8.0\LeaveManagementSystem.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Persistence\obj\Debug\net8.0\LeaveManagementSystem.Persistence.AssemblyInfoInputs.cache
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Persistence\obj\Debug\net8.0\LeaveManagementSystem.Persistence.AssemblyInfo.cs
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Persistence\obj\Debug\net8.0\LeaveManagementSystem.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\sujal.nage\source\repos\LeaveManagementSystem\LeaveManagementSystem.Persistence\obj\Debug\net8.0\LeaveManagementSystem.Persistence.sourcelink.json

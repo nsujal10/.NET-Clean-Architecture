@@ -3,6 +3,34 @@
   "WorkspaceRootPath": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C5E1CEC4-209A-42A5-BED1-082CB39CD024}|LeaveManagementSystem\\LeaveManagementSystem.API.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5E1CEC4-209A-42A5-BED1-082CB39CD024}|LeaveManagementSystem\\LeaveManagementSystem.API.csproj|solutionrelative:leavemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\configurations\\leaverequestconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\configurations\\leaverequestconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\configurations\\leavebalanceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\configurations\\leavebalanceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\configurations\\leavetypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\configurations\\leavetypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7FDF67F2-20EF-4D63-847E-920D7BA21175}|LeaveManagementSystem.Domain\\LeaveManagementSystem.Domain.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.domain\\entities\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7FDF67F2-20EF-4D63-847E-920D7BA21175}|LeaveManagementSystem.Domain\\LeaveManagementSystem.Domain.csproj|solutionrelative:leavemanagementsystem.domain\\entities\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -27,6 +55,22 @@
       "RelativeMoniker": "D:0:0:{7FDF67F2-20EF-4D63-847E-920D7BA21175}|LeaveManagementSystem.Domain\\LeaveManagementSystem.Domain.csproj|solutionrelative:leavemanagementsystem.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.application\\interfaces\\ileaverequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|solutionrelative:leavemanagementsystem.application\\interfaces\\ileaverequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|solutionrelative:leavemanagementsystem.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.application\\interfaces\\ileavetyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|solutionrelative:leavemanagementsystem.application\\interfaces\\ileavetyperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C72AC9-6C40-4627-BE1E-1E6611558AC1}|LeaveManagementSystem.Application\\LeaveManagementSystem.Application.csproj|solutionrelative:leavemanagementsystem.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C5E1CEC4-209A-42A5-BED1-082CB39CD024}|LeaveManagementSystem\\LeaveManagementSystem.API.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5E1CEC4-209A-42A5-BED1-082CB39CD024}|LeaveManagementSystem\\LeaveManagementSystem.API.csproj|solutionrelative:leavemanagementsystem\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -37,10 +81,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C5E1CEC4-209A-42A5-BED1-082CB39CD024}|LeaveManagementSystem\\LeaveManagementSystem.API.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5E1CEC4-209A-42A5-BED1-082CB39CD024}|LeaveManagementSystem\\LeaveManagementSystem.API.csproj|solutionrelative:leavemanagementsystem\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,10 +99,6 @@
       "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{314E1919-FAF8-49B8-BA8E-BC972C38429C}|LeaveManagementSystem.Infrastructure\\LeaveManagementSystem.Infrastructure.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{314E1919-FAF8-49B8-BA8E-BC972C38429C}|LeaveManagementSystem.Infrastructure\\LeaveManagementSystem.Infrastructure.csproj|solutionrelative:leavemanagementsystem.infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -73,14 +109,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{314E1919-FAF8-49B8-BA8E-BC972C38429C}|LeaveManagementSystem.Infrastructure\\LeaveManagementSystem.Infrastructure.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.infrastructure\\services\\datetimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{314E1919-FAF8-49B8-BA8E-BC972C38429C}|LeaveManagementSystem.Infrastructure\\LeaveManagementSystem.Infrastructure.csproj|solutionrelative:leavemanagementsystem.infrastructure\\services\\datetimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FDF67F2-20EF-4D63-847E-920D7BA21175}|LeaveManagementSystem.Domain\\LeaveManagementSystem.Domain.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FDF67F2-20EF-4D63-847E-920D7BA21175}|LeaveManagementSystem.Domain\\LeaveManagementSystem.Domain.csproj|solutionrelative:leavemanagementsystem.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.persistence\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD6E2A1-092A-4839-8824-29D6D4157BA9}|LeaveManagementSystem.Persistence\\LeaveManagementSystem.Persistence.csproj|solutionrelative:leavemanagementsystem.persistence\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{314E1919-FAF8-49B8-BA8E-BC972C38429C}|LeaveManagementSystem.Infrastructure\\LeaveManagementSystem.Infrastructure.csproj|c:\\users\\sujal.nage\\source\\repos\\leavemanagementsystem\\leavemanagementsystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -98,33 +126,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem\\Program.cs*",
+              "RelativeToolTip": "LeaveManagementSystem\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:25:58.839Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "LeaveRequest.cs",
-              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs",
-              "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "LeaveRequestConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\LeaveRequestConfiguration.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Configurations\\LeaveRequestConfiguration.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\LeaveRequestConfiguration.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Configurations\\LeaveRequestConfiguration.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T12:11:01.877Z",
+              "WhenOpened": "2026-06-17T13:23:07.33Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "LeaveBalanceConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\LeaveBalanceConfiguration.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Configurations\\LeaveBalanceConfiguration.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\LeaveBalanceConfiguration.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Configurations\\LeaveBalanceConfiguration.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T13:22:59.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaveTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\LeaveTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Configurations\\LeaveTypeConfiguration.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\LeaveTypeConfiguration.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Configurations\\LeaveTypeConfiguration.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T13:22:50.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Configurations\\EmployeeConfiguration.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Configurations\\EmployeeConfiguration.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Configurations\\EmployeeConfiguration.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T13:20:35.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "LeaveBalance.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveBalance.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Entities\\LeaveBalance.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveBalance.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\LeaveBalance.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveBalance.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\LeaveBalance.cs*",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-17T12:10:55.639Z",
@@ -132,33 +212,72 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "LeaveType.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveType.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Entities\\LeaveType.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveType.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\LeaveType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveType.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\LeaveType.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-17T12:10:48.871Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\DependencyInjection.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Persistence\\DependencyInjection.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:07:59.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILeaveRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\ILeaveRequestRepository.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Application\\Interfaces\\ILeaveRequestRepository.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\ILeaveRequestRepository.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Application\\Interfaces\\ILeaveRequestRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:36:14.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "LeaveManagementSystem.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:36:12.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\Employee.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Entities\\Employee.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\Employee.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\Employee.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\Employee.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-17T12:10:41.128Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "LeaveStatus.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Enums\\LeaveStatus.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Enums\\LeaveStatus.cs",
@@ -171,7 +290,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Common\\BaseEntity.cs",
@@ -184,7 +303,59 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Domain\\Entities\\LeaveRequest.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:11:01.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:05:46.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ILeaveTypeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\ILeaveTypeRepository.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Application\\Interfaces\\ILeaveTypeRepository.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\ILeaveTypeRepository.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Application\\Interfaces\\ILeaveTypeRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:36:03.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "LeaveManagementSystem.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Interfaces\\IEmployeeRepository.cs*",
+              "RelativeToolTip": "LeaveManagementSystem.Application\\Interfaces\\IEmployeeRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:35:21.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "LeaveRequestsController.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem\\Controllers\\LeaveRequestsController.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem\\Controllers\\LeaveRequestsController.cs",
@@ -197,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "LeaveTypesController.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem\\Controllers\\LeaveTypesController.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem\\Controllers\\LeaveTypesController.cs",
@@ -210,7 +381,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "EmployeesController.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem\\Controllers\\EmployeesController.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem\\Controllers\\EmployeesController.cs",
@@ -223,20 +394,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DependencyInjection.cs",
-              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\DependencyInjection.cs",
-              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\DependencyInjection.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\DependencyInjection.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Persistence\\DependencyInjection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T12:07:59.727Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 20,
               "Title": "UnitOfWork.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Repositories\\UnitOfWork.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Repositories\\UnitOfWork.cs",
@@ -249,7 +407,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 21,
               "Title": "LeaveRequestRepository.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Repositories\\LeaveRequestRepository.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Repositories\\LeaveRequestRepository.cs",
@@ -262,7 +420,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 22,
               "Title": "LeaveTypeRepository.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Repositories\\LeaveTypeRepository.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Repositories\\LeaveTypeRepository.cs",
@@ -275,7 +433,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 23,
               "Title": "EmployeeRepository.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Repositories\\EmployeeRepository.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Repositories\\EmployeeRepository.cs",
@@ -288,20 +446,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Context\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T12:05:46.286Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 24,
               "Title": "CurrentUserService.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Infrastructure\\Services\\CurrentUserService.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Infrastructure\\Services\\CurrentUserService.cs",
@@ -314,7 +459,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 25,
               "Title": "EmailService.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Infrastructure\\Services\\EmailService.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Infrastructure\\Services\\EmailService.cs",
@@ -327,7 +472,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 26,
               "Title": "DateTimeService.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Infrastructure\\Services\\DateTimeService.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Infrastructure\\Services\\DateTimeService.cs",
@@ -340,20 +485,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Class1.cs",
-              "RelativeDocumentMoniker": "LeaveManagementSystem.Persistence\\Class1.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Persistence\\Class1.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Persistence\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T11:51:54.82Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 27,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Infrastructure\\Class1.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Infrastructure\\Class1.cs",
@@ -366,20 +498,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Class1.cs",
-              "RelativeDocumentMoniker": "LeaveManagementSystem.Domain\\Class1.cs",
-              "ToolTip": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Domain\\Class1.cs",
-              "RelativeToolTip": "LeaveManagementSystem.Domain\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T11:51:06.172Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 28,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\sujal.nage\\source\\repos\\LeaveManagementSystem\\LeaveManagementSystem.Application\\Class1.cs",
               "RelativeDocumentMoniker": "LeaveManagementSystem.Application\\Class1.cs",

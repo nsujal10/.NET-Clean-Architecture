@@ -8,15 +8,9 @@ public class LeaveType : BaseEntity
 
     public int TotalDays { get; set; }
 
-    public ICollection<LeaveBalance> LeaveBalances
-    {
-        get;
-        set;
-    } = new List<LeaveBalance>();
+    public ICollection<LeaveBalance> LeaveBalances { get; set; }
+        = new List<LeaveBalance>();
 
-    public ICollection<LeaveRequest> LeaveRequests
-    {
-        get;
-        set;
-    } = new List<LeaveRequest>();
+    public ICollection<LeaveRequest> LeaveRequests { get; set; }
+        = new List<LeaveRequest>();
 }

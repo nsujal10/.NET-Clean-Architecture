@@ -15,11 +15,12 @@ public class LeaveRequest : BaseEntity
 
     public int NumberOfDays { get; set; }
 
-    public string? Reason { get; set; }
+    public string Reason { get; set; } = string.Empty;
 
     public LeaveStatus Status { get; set; }
+        = LeaveStatus.Pending;
 
-    public Employee Employee { get; set; } = null!;
+    public Employee? Employee { get; set; }
 
-    public LeaveType LeaveType { get; set; } = null!;
+    public LeaveType? LeaveType { get; set; }
 }
