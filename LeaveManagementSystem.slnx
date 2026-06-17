@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="LeaveManagementSystem/LeaveManagementSystem.csproj" />
+  <Project Path="LeaveManagementSystem.Application/LeaveManagementSystem.Application.csproj" />
+  <Project Path="LeaveManagementSystem.Domain/LeaveManagementSystem.Domain.csproj" />
+  <Project Path="LeaveManagementSystem.Infrastructure/LeaveManagementSystem.Infrastructure.csproj" />
+  <Project Path="LeaveManagementSystem.Persistence/LeaveManagementSystem.Persistence.csproj" />
+  <Project Path="LeaveManagementSystem/LeaveManagementSystem.API.csproj" />
 </Solution>
